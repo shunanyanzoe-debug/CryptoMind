@@ -1,0 +1,8 @@
+Flask==2.3.3
+pandas
+numpy
+scikit-learn
+flask_cors
+matplotlib
+
+
